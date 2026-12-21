@@ -1,5 +1,7 @@
 # Exact moments of the Toeplitz and Hankel limiting spectral distributions
 
+The paper: [paper.pdf](paper/paper.pdf)
+
 Code, data and paper for computing the moments of the limiting spectral
 distributions of random symmetric Toeplitz and Hankel matrices (Bryc, Dembo and
 Jiang 2006; Hammond and Miller 2005) in exact rational arithmetic, through
