@@ -1,5 +1,7 @@
 # Exact moments of the Toeplitz and Hankel limiting spectral distributions
 
+Zenodo: [doi:10.5281/zenodo.23329815](https://doi.org/10.5281/zenodo.23329815) (all versions).
+
 The paper: [paper.pdf](paper/paper.pdf)
 
 Code, data and paper for computing the moments of the limiting spectral
